@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Conferencia de la Guerra Fría</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Montserrat:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+    <!-- Three.js for 3D Background -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+    <!-- 3D Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Content Layer -->
+    <main class="app-shell">
+
+        <!-- Cover Screen -->
+        <section id="screen-cover" class="screen active">
+            <div class="hero-card glass">
+                <p class="chip">Conferencia Académica Interactiva</p>
+                <h1>Conferencia de la <span>Guerra Fría</span></h1>
+                <p class="lead">
+                    Un recorrido visual e histórico por el conflicto geopolítico que redefinió el orden mundial del
+                    siglo XX.
+                </p>
+
+                <div class="info-panels">
+                    <article class="panel">
+                        <h3>Institución</h3>
+                        <p>Institución Educativa bicentenario </p>
+                    </article>
+                    <article class="panel">
+                        <h3>Docente</h3>
+                        <p>Prof. Historia Contemporánea</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Estudiantes</h3>
+                        <p>Aparicio y Gabriel</p>
+                    </article>
+                    <article class="panel">
+                        <h3>Tema Central</h3>
+                        <p>Diplomacia, tensión nuclear y bloques de poder</p>
+                    </article>
+                </div>
+
+                <button id="start-btn" class="btn btn-gold" style="display: none;">Bienvenidos a la Conferencia</button>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
